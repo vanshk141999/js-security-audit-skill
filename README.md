@@ -4,7 +4,7 @@ A coding-agent skill that turns your agent into a security auditor for JavaScrip
 
 It covers vanilla browser JavaScript and jQuery plugins, React and other front-end frameworks (Vue, Angular, Svelte), Node, Deno, and Bun services, Express/Fastify/Nest APIs, Next.js/Nuxt/Remix/SvelteKit apps, npm packages, Electron apps, serverless and edge handlers, and CMS admin or block-editor scripts.
 
-This is a JavaScript-scoped derivative of [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (the general `security-audit` skill), based on upstream commit [`c1c8a8c`](https://github.com/cloudflare/security-audit-skill/commit/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8). The workflow, validators, and schema are unchanged from that commit. The JavaScript scope, `JS-AND-NODE.md`, and the JavaScript reconnaissance and attack-class items are additions. For targets with no JavaScript or TypeScript, use the upstream skill.
+For targets with no JavaScript or TypeScript, use the general `security-audit` skill instead.
 
 ## What it does
 
@@ -98,4 +98,4 @@ The skill is guidance by default. Security questions, focused reviews, and triag
 
 ## License
 
-MIT -- see [LICENSE](LICENSE). Derived from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), copyright Cloudflare, Inc.
+MIT -- see [LICENSE](LICENSE).

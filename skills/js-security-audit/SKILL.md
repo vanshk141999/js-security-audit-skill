@@ -197,7 +197,3 @@ Do not end the run before one of exactly two terminal states: (a) all Phase 6 ar
 8. Re-reporting carried same-source prior confirmed records or using them as exemplars that anchor the hunt.
 9. Assigning severity to `needs_validation` records.
 10. Writing the report before independent verification or letting prose and JSON disagree.
-
-## Provenance
-
-Derived from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) at commit `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8`, MIT licensed; see [LICENSE](LICENSE). Workflow, validators, and schema are unchanged from that commit. JavaScript scope, [JS-AND-NODE.md](JS-AND-NODE.md), and the JavaScript reconnaissance items are additions.
